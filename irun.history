@@ -1,0 +1,6 @@
+s1(16Jun2026:09:15:10):  irun memory_tb.sv -access +rwc -gui -coverage all 
+s2(16Jun2026:10:07:32):  irun memory.v -access +rwc -gui -coverage all 
+s3(16Jun2026:14:02:25):  irun mem_mon.sv -access +rwc -gui -coverage all 
+s4(16Jun2026:14:03:18):  irun mem_mon.sv memory_tb.sv -access +rwc -gui -coverage all 
+s5(16Jun2026:14:03:26):  irun mem_mon.sv memory_tb.sv -access +rwc -gui -coverage all 
+s6(16Jun2026:14:06:54):  irun memory_tb.sv -access +rwc -gui -coverage all 
